@@ -1,79 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>React Native Doctor | Fix, Modernise & Build Mobile Apps</title>
-  <meta name="description" content="React Native developer helping businesses fix existing apps, modernise legacy mobile projects, and build new iOS and Android apps from scratch." />
-  <link rel="stylesheet" href="styles.css" />
+  <title>React Native Doctor | Fix, modernise and build iOS and Android apps</title>
+  <meta name="description" content="React Native developer helping businesses fix and upgrade existing iOS and Android apps, and build new ones from scratch. Expo upgrades, build failures, store rejections, payments and API integrations." />
+  <meta property="og:title" content="React Native Doctor | Fix, modernise and build mobile apps" />
+  <meta property="og:description" content="Fixing, upgrading and building React Native apps for iOS and Android, from first diagnosis to App Store and Google Play release." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#07111f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230ea5e9'/%3E%3Cpath d='M28 16h8v12h12v8H36v12h-8V36H16v-8h12z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <nav>
+  <header class="site-nav">
     <div class="container nav-inner">
-      <div class="brand">React Native Doctor</div>
-      <div class="nav-links">
+      <a class="brand" href="#top" aria-label="React Native Doctor, home">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        React Native Doctor
+      </a>
+      <nav class="nav-links" aria-label="Main">
         <a href="#services">Services</a>
-        <a href="#build">Build From Scratch</a>
-        <a href="#work">Projects</a>
-        <a href="#contact">Contact</a>
-      </div>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <main>
-    <section class="hero">
+  <main id="main">
+    <section class="hero" id="top">
       <div class="container hero-grid">
-        <div>
-          <div class="badge">React Native • Expo • TypeScript • iOS • Android</div>
-          <h1>Fix your existing app or build a new one <span class="gradient-text">from scratch.</span></h1>
-          <p>
-            I help businesses rescue broken React Native apps, modernise outdated mobile projects, and build production-ready iOS and Android apps with clean code, reliable integrations, and app store support.
+        <div class="hero-copy">
+          <p class="eyebrow">React Native · Expo · TypeScript · iOS · Android</p>
+          <h1>Fix the app you have, or build the one you need.</h1>
+          <p class="lead">
+            I help businesses get stuck React Native apps building and shipping again, bring outdated projects
+            up to current Expo and React Native releases, and build new iOS and Android apps from scratch,
+            through to App Store and Google Play release.
           </p>
 
           <div class="actions">
-            <a class="btn btn-primary" href="#contact">Discuss Your App</a>
-            <a class="btn btn-secondary" href="#services">View Services</a>
+            <a class="btn btn-primary" href="#contact">Discuss your app</a>
+            <a class="btn btn-secondary" href="#work">See my work</a>
           </div>
 
-          <div class="trust-strip">
-            <div class="trust-item">
-              <strong>4+ yrs</strong>
-              <span>React Native experience</span>
-            </div>
-            <div class="trust-item">
-              <strong>iOS + Android</strong>
-              <span>Cross-platform delivery</span>
-            </div>
-            <div class="trust-item">
-              <strong>Store releases</strong>
-              <span>App Store & Play Store</span>
-            </div>
-            <div class="trust-item">
-              <strong>Production</strong>
-              <span>Real-world app support</span>
-            </div>
-          </div>
+          <dl class="trust-strip">
+            <div class="trust-item"><dt>Nearly 5 years</dt><dd>shipping production React Native apps</dd></div>
+            <div class="trust-item"><dt>iOS and Android</dt><dd>one codebase, both stores</dd></div>
+            <div class="trust-item"><dt>End to end</dt><dd>from diagnosis to store release</dd></div>
+          </dl>
         </div>
 
-        <aside class="hero-card">
-          <div class="status">
-            <div class="status-row">
-              <strong>App Doctor</strong>
-              <span>Bug fixes, crashes, upgrades, build failures, store issues.</span>
-            </div>
-            <div class="status-row">
-              <strong>New App Builder</strong>
-              <span>Mobile apps from idea to launch with React Native and Expo.</span>
-            </div>
-            <div class="status-row">
-              <strong>Integration Specialist</strong>
-              <span>GraphQL, REST APIs, Stripe Payment API, Third Party API, push notifications, QR/barcode scanning.</span>
-            </div>
-            <div class="status-row">
-              <strong>Legacy Modernisation</strong>
-              <span>Revive old apps and make them maintainable again.</span>
-            </div>
+        <aside class="hero-card" aria-label="What I do">
+          <div class="status-row">
+            <strong>App rescue</strong>
+            <span>Crashes, build failures, broken dependencies and store rejections.</span>
+          </div>
+          <div class="status-row">
+            <strong>Upgrades</strong>
+            <span>Older apps brought up to current Expo and React Native releases.</span>
+          </div>
+          <div class="status-row">
+            <strong>Integrations</strong>
+            <span>REST and GraphQL APIs, Stripe and Apple Pay, push notifications, QR and barcode scanning.</span>
+          </div>
+          <div class="status-row">
+            <strong>New apps</strong>
+            <span>From idea to launch with React Native and Expo.</span>
           </div>
         </aside>
       </div>
@@ -82,82 +81,59 @@
     <section id="services">
       <div class="container">
         <div class="section-header">
+          <p class="eyebrow">Services</p>
           <h2>What I can help with</h2>
-          <p>Whether you already have an app that needs fixing, or you want a new app built from scratch, I can help you move from problem to production.</p>
+          <p>Whether you have an app that needs fixing or an idea that needs building, the aim is the same: a stable app, live in both stores.</p>
         </div>
 
         <div class="grid-3">
-          <div class="card">
-            <h3>Fix Existing Apps</h3>
-            <p>For apps that are broken, unstable, unfinished, or difficult to maintain.</p>
+          <article class="card">
+            <h3>Fix existing apps</h3>
+            <p>For apps that are broken, unstable, unfinished or hard to maintain.</p>
             <ul>
               <li>Crash and bug fixing</li>
               <li>Build and dependency errors</li>
-              <li>React Native / Expo upgrades</li>
               <li>Navigation and UI issues</li>
               <li>API integration problems</li>
-              <li>App Store / Play Store issues</li>
+              <li>App Store and Google Play rejections</li>
             </ul>
-          </div>
+          </article>
 
-          <div class="card" id="build">
-            <h3>Build New Apps</h3>
-            <p>For founders and businesses who need a working mobile app from idea to launch.</p>
+          <article class="card">
+            <h3>Modernise and upgrade</h3>
+            <p>For apps that have fallen behind and need to stay accepted by the stores.</p>
+            <ul>
+              <li>Expo and React Native upgrades</li>
+              <li>Outdated package replacement</li>
+              <li>Refactoring and clean-up</li>
+              <li>Performance improvements</li>
+              <li>New features on existing code</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Build new apps</h3>
+            <p>For founders and businesses who need a working app from idea to launch.</p>
             <ul>
               <li>React Native and Expo apps</li>
-              <li>Authentication and user flows</li>
-              <li>Dashboards and forms</li>
-              <li>Payments and subscriptions</li>
-              <li>Push notifications</li>
-              <li>Production-ready release support</li>
+              <li>Sign-in and user accounts</li>
+              <li>Forms, lists and dashboards</li>
+              <li>Payments and push notifications</li>
+              <li>Store listings and release</li>
             </ul>
-          </div>
-
-          <div class="card">
-            <h3>Modernise Legacy Apps</h3>
-            <p>For older apps that need upgrading, cleanup, or new features.</p>
-            <ul>
-              <li>Outdated package upgrades</li>
-              <li>Code refactoring</li>
-              <li>Performance improvements</li>
-              <li>Technical debt reduction</li>
-              <li>Feature enhancements</li>
-              <li>Long-term maintainability</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-header">
-          <h2>Technical skills</h2>
-          <p>Practical production experience across mobile development, backend integration, payments, releases, and enterprise app maintenance.</p>
+          </article>
         </div>
 
-        <div class="card">
+        <div class="card problems">
+          <h3>Common problems I fix</h3>
           <div class="pill-list">
-            <span class="pill">React Native</span>
-            <span class="pill">Expo</span>
-            <span class="pill">TypeScript</span>
-            <span class="pill">JavaScript</span>
-            <span class="pill">Node.js</span>
-            <span class="pill">FastAPI</span>
-            <span class="pill">GraphQL</span>
-            <span class="pill">REST APIs</span>
-            <span class="pill">PostgreSQL</span>
-            <span class="pill">MS SQL Server</span>
-            <span class="pill">Stripe</span>
-            <span class="pill">Apple Pay</span>
-            <span class="pill">Push Notifications</span>
-            <span class="pill">QR Codes</span>
-            <span class="pill">Barcode Scanning</span>
-            <span class="pill">Image Uploads</span>
-            <span class="pill">App Store</span>
-            <span class="pill">Google Play</span>
-            <span class="pill">EAS Build</span>
-            <span class="pill">AI-assisted Development</span>
+            <span class="pill">Expo project no longer builds</span>
+            <span class="pill">App rejected by Apple or Google</span>
+            <span class="pill">Push notifications unreliable</span>
+            <span class="pill">Payment flow failing</span>
+            <span class="pill">API calls breaking</span>
+            <span class="pill">Previous developer unavailable</span>
+            <span class="pill">No documentation</span>
           </div>
         </div>
       </div>
@@ -166,137 +142,160 @@
     <section id="work">
       <div class="container">
         <div class="section-header">
-          <h2>Relevant project experience</h2>
-          <p>Examples of the type of real-world mobile app work I can support.</p>
+          <p class="eyebrow">Work</p>
+          <h2>Selected projects</h2>
+          <p>Production apps I have taken over, extended and released. Each has a full case study and a short demo video on my portfolio.</p>
         </div>
 
         <div class="grid-3">
-          <div class="card project">
+          <article class="card project">
             <div>
-              <small>Travel / Consumer App</small>
+              <p class="tag">Enterprise · Live</p>
+              <h3>MaintiMizer Mobile</h3>
+              <p>Mobile front end of an enterprise maintenance platform. Took over a limited app, completed work requests, built the inventory module with barcode scanning, and now building the work order module.</p>
+            </div>
+            <div class="project-links">
+              <a href="https://gretaallwyn.github.io/maintimizer.html" target="_blank" rel="noopener noreferrer">Case study</a>
+              <a href="https://youtube.com/shorts/oiW7-mfSn50" target="_blank" rel="noopener noreferrer">Demo video</a>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div>
+              <p class="tag">Travel · Pre-launch</p>
               <h3>LoungeLinked</h3>
-              <p>Premium airport lounge mobile app with QR passes, payments, push notifications, GraphQL backend, and app release support.</p>
+              <p>Full-stack app for sharing or buying airport lounge passes. Took over an undocumented app and API, modernised them, and built the lounge pass purchase journey with Stripe and Apple Pay.</p>
             </div>
-            <ul>
-              <li>React Native + Expo</li>
-              <li>Stripe integration</li>
-              <li>QR pass generation</li>
-            </ul>
-          </div>
-
-          <div class="card project">
-            <div>
-              <small>Enterprise App</small>
-              <h3>MaintiMizer</h3>
-              <p>Maintenance and inventory mobile application with work requests, stock workflows, barcode scanning, and legacy backend integration.</p>
+            <div class="project-links">
+              <a href="https://gretaallwyn.github.io/loungelinked.html" target="_blank" rel="noopener noreferrer">Case study</a>
+              <a href="https://youtube.com/shorts/WnmWJqVbGrA" target="_blank" rel="noopener noreferrer">Demo video</a>
             </div>
-            <ul>
-              <li>Enterprise workflows</li>
-              <li>Barcode scanning</li>
-              <li>SOAP / REST integration</li>
-            </ul>
-          </div>
+          </article>
 
-          <div class="card project">
+          <article class="card project">
             <div>
-              <small>AI App Project (IN DEVELOPMENT)</small>
+              <p class="tag">My own app · Live</p>
               <h3>Scripture Memory Stars</h3>
-              <p>Mobile learning app being extended with AI features, backend services, donation payments, and modern app architecture.</p>
+              <p>Bible memory app I designed, built and released end to end: React Native app, FastAPI backend, AI verse explanations and the Bible in 29 languages.</p>
             </div>
-            <ul>
-              <li>React Native + Expo</li>
-              <li>FastAPI backend</li>
-              <li>AI-assisted features</li>
-            </ul>
+            <div class="project-links">
+              <a href="https://gretaallwyn.github.io/scripture-memory-stars.html" target="_blank" rel="noopener noreferrer">Case study</a>
+              <a href="https://youtube.com/shorts/RKV_H--Wer0" target="_blank" rel="noopener noreferrer">Demo video</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Skills</p>
+          <h2>Technical skills</h2>
+          <p>Production experience across mobile apps, backend integration, payments and store releases.</p>
+        </div>
+
+        <div class="skill-grid">
+          <div class="card skill">
+            <h3>Mobile</h3>
+            <p>React Native, Expo, TypeScript, JavaScript, React Navigation, Redux Toolkit, Apollo Client</p>
+          </div>
+          <div class="card skill">
+            <h3>Backend and APIs</h3>
+            <p>REST, GraphQL, Ruby on Rails, FastAPI (Python), PostgreSQL, third-party APIs</p>
+          </div>
+          <div class="card skill">
+            <h3>Payments and features</h3>
+            <p>Stripe, Apple Pay, push notifications, QR and barcode scanning, camera and file uploads</p>
+          </div>
+          <div class="card skill">
+            <h3>Release</h3>
+            <p>Expo EAS, TestFlight, App Store Connect, Google Play Console, GitHub, CircleCI</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section>
+    <section id="process">
       <div class="container">
         <div class="section-header">
+          <p class="eyebrow">Process</p>
           <h2>How I work</h2>
-          <p>A clear, practical process for fixing problems or building new features without unnecessary complexity.</p>
+          <p>A clear, practical process, with small, tested changes and no surprises in production.</p>
         </div>
 
-        <div class="grid-2">
-          <div class="card process-step">
-            <div class="number">1</div>
+        <ol class="grid-2 steps">
+          <li class="card process-step">
+            <span class="number" aria-hidden="true">1</span>
             <div>
               <h3>Review</h3>
-              <p>I understand your app, codebase, issue, business goal, and current blockers.</p>
+              <p>I look at your app, the codebase and the problem, and agree what a good outcome is.</p>
             </div>
-          </div>
-
-          <div class="card process-step">
-            <div class="number">2</div>
+          </li>
+          <li class="card process-step">
+            <span class="number" aria-hidden="true">2</span>
             <div>
               <h3>Diagnose</h3>
-              <p>I identify the technical cause, risks, dependencies, and best route forward.</p>
+              <p>I find the cause, explain the options and risks in plain terms, and agree a plan before any work starts.</p>
             </div>
-          </div>
-
-          <div class="card process-step">
-            <div class="number">3</div>
+          </li>
+          <li class="card process-step">
+            <span class="number" aria-hidden="true">3</span>
             <div>
-              <h3>Fix or Build</h3>
-              <p>I implement clean, practical solutions with production-readiness in mind.</p>
+              <h3>Fix or build</h3>
+              <p>I work in small, focused changes and test each one on a fresh build.</p>
             </div>
-          </div>
-
-          <div class="card process-step">
-            <div class="number">4</div>
+          </li>
+          <li class="card process-step">
+            <span class="number" aria-hidden="true">4</span>
             <div>
               <h3>Release</h3>
-              <p>I support testing, builds, app store submissions, and ongoing improvements.</p>
+              <p>I handle builds, TestFlight, store submissions and review responses, and stay on hand afterwards.</p>
             </div>
-          </div>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section id="contact">
       <div class="container">
         <div class="cta">
-          <h2>Let's Build Something Great Together</h2>
+          <p class="eyebrow">Contact</p>
+          <h2>Tell me about your app</h2>
           <p>
-            Whether you're fixing an existing app, modernising legacy code, or starting from scratch, I'd love to hear about your project.
+            Send a short note on what the app does and what is going wrong, or what you would like built.
+            I will reply with my honest view of the next step.
           </p>
 
           <div class="contact-grid">
             <a class="contact-card" href="mailto:gretaphilip29@gmail.com">
-              <span class="contact-icon">📧</span>
+              <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
               <strong>Email</strong>
               <small>gretaphilip29@gmail.com</small>
             </a>
-
-            <a class="contact-card" href="https://www.linkedin.com/in/greta-allwyn/" target="_blank" rel="noopener">
-              <span class="contact-icon">💼</span>
+            <a class="contact-card" href="https://www.linkedin.com/in/greta-allwyn-384b2221b" target="_blank" rel="noopener noreferrer">
+              <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3v11H4z M5.5 4.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4z M10 9h3v1.6c.5-.9 1.7-1.8 3.4-1.8 3 0 3.6 2 3.6 4.6V20h-3v-5.8c0-1.4 0-3-1.9-3s-2.1 1.4-2.1 2.9V20h-3z" fill="currentColor"/></svg>
               <strong>LinkedIn</strong>
-              <small>Connect with me</small>
+              <small>Greta Allwyn</small>
             </a>
-
-            <a class="contact-card" href="https://gretaallwyn.github.io/" target="_blank" rel="noopener">
-              <span class="contact-icon">🌐</span>
+            <a class="contact-card" href="https://gretaallwyn.github.io/" target="_blank" rel="noopener noreferrer">
+              <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M3 12h18 M12 3c2.5 2.7 2.5 15.3 0 18 M12 3c-2.5 2.7-2.5 15.3 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
               <strong>Portfolio</strong>
-              <small>View my work</small>
+              <small>Case studies and demos</small>
             </a>
           </div>
 
-          <p class="availability">
-            Available for hourly, fixed-price, contract, and long-term remote projects.
-          </p>
+          <p class="availability">Available for fixed-price, hourly and ongoing remote work.</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      React Native Doctor — Fixing, modernising, and building mobile apps for iOS and Android.
+    <div class="container footer-inner">
+      <span>React Native Doctor · Greta Allwyn</span>
+      <span>Fixing, modernising and building iOS and Android apps.</span>
     </div>
   </footer>
-
 </body>
 </html>

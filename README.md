@@ -1,147 +1,30 @@
 # React Native Doctor
 
-A professional website for **React Native Doctor** – helping businesses fix, maintain, upgrade, and support existing React Native applications or build a new one from scratch.
+Website for **React Native Doctor**, the freelance practice of Greta Allwyn, a React Native developer who fixes, upgrades and builds iOS and Android apps.
 
+## Services
 
-## Overview
+- **Fix existing apps:** crashes, build and dependency errors, navigation and UI issues, API problems, App Store and Google Play rejections.
+- **Modernise and upgrade:** Expo and React Native upgrades, outdated packages, refactoring, performance and new features on existing code.
+- **Build new apps:** React Native and Expo apps from idea to launch, including sign-in, payments, push notifications and store release.
 
-I help businesses rescue broken React Native apps, modernise outdated mobile projects, and build production-ready iOS and Android apps with clean code, reliable integrations, and app store support.
+## Selected work
 
+| Project | Type | Demo |
+| --- | --- | --- |
+| [MaintiMizer Mobile](https://gretaallwyn.github.io/maintimizer.html) | Enterprise maintenance app · live | [Video](https://youtube.com/shorts/oiW7-mfSn50) |
+| [LoungeLinked](https://gretaallwyn.github.io/loungelinked.html) | Airport lounge pass app · pre-launch | [Video](https://youtube.com/shorts/WnmWJqVbGrA) |
+| [Scripture Memory Stars](https://gretaallwyn.github.io/scripture-memory-stars.html) | My own app · live | [Video](https://youtube.com/shorts/RKV_H--Wer0) |
 
-Services include:
-
-## Fix Existing Apps
-
-  For apps that are broken, unstable, unfinished, or difficult to maintain.
-  
-  * Crash and bug fixing
-  * Build and dependency errors
-  * React Native / Expo upgrades
-  * Navigation and UI issues
-  * API integration problems
-  * App Store / Play Store issues
-
-## Build New Apps
-
-  For founders and businesses who need a working mobile app from idea to launch.
-  
-  * React Native and Expo apps
-  * Authentication and user flows
-  * Dashboards and forms
-  * Payments and subscriptions
-  * Push notifications
-  * Production-ready release support
-
-## Modernise Legacy Apps
-
-  For older apps that need upgrading, cleanup, or new features.
-  
-  * outdated package upgrades
-  * Code refactoring
-  * Performance improvements
-  * Technical debt reduction
-  * Feature enhancements
-  * Long-term maintainability
-
-  
-## Demo Projects
-
-### LoungeLinked
-
-Travel and airport lounge access platform built with React Native, payments, notifications and API integrations.
-
-Video:
-
-https://youtube.com/shorts/_eG5IxXLwgU?feature=share
-
-### MaintiMizer
-
-Enterprise maintenance and inventory mobile application enhancements, production support and user-focused improvements.
-
-Video:
-
-https://youtube.com/shorts/KSSaIAK7g28?feature=share
-
-
-## Tech Stack
-
-### Mobile
-
-* React Native
-* Expo
-* TypeScript
-* JavaScript
-
-### Backend & APIs
-
-* REST APIs
-* GraphQL
-* Third-party API integrations
-* Full-stack collaboration with backend systems
-
-### Payments & Integrations
-
-* Stripe
-* Apple Pay
-* Push Notifications
-* Deep Linking
-
-### Databases & Cloud
-
-* PostgreSQL
-* Firebase
-* Cloud services
-
-### Release & Deployment
-
-* App Store Connect
-* Google Play Console
-* TestFlight
-* EAS Build
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Postman
-* AI-assisted development tools
-
-
-## Features
-
-* Modern landing page
-* Services section
-* Pricing packages
-* Experience section
-* Demo work section
-* Process section
-* Contact section
-* SEO-friendly structure
-
-## Typical Problems I Help With
-
-* Existing Expo project no longer builds
-* App rejected by App Store or Play Store
-* Push notifications not working reliably
-* Payment flow issues
-* API integration problems
-* Performance bottlenecks
-* Short-term support and maintenance
-
-## Deployment
-
-This website can be deployed easily using:
-
-* GitHub Pages
-* Netlify
-* Vercel
+Full case studies: [gretaallwyn.github.io](https://gretaallwyn.github.io/)
 
 ## Contact
 
-Available for freelance, contract and maintenance work.
+- Email: gretaphilip29@gmail.com
+- LinkedIn: [Greta Allwyn](https://www.linkedin.com/in/greta-allwyn-384b2221b)
 
----
+Available for fixed-price, hourly and ongoing remote work.
 
-Built with the philosophy that businesses often need a reliable engineer to maintain, improve and support existing applications.
+## About this site
 
+A single static page (`index.html` and `styles.css`) with no build step. It is responsive, keyboard-accessible and can be hosted on GitHub Pages, Netlify or Vercel.
